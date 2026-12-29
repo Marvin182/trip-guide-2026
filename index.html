@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>Private Trip Guide</title>
+<link data-tg rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ef4e2f'/%3E%3Ccircle cx='21' cy='10.5' r='3' fill='%23fcd8c7'/%3E%3Cpath d='M5 23l7.5-11 4.5 6.2 3-3.7L27 23H5z' fill='%23fff'/%3E%3C/svg%3E">
+<style data-tg>
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;padding:0;min-height:100%;background:#f6f3ee;color:#141414;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:max(24px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.tg-card{width:100%;max-width:392px;background:#ffffff;border:1px solid #ddd5c8;border-top:2px solid #b8322f;border-radius:6px;padding:30px 28px 24px;box-shadow:0 8px 28px rgba(20,20,20,.06),0 1px 2px rgba(20,20,20,.04)}
+.tg-head{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:22px}
+.tg-mark{width:36px;height:36px;display:block;margin-bottom:6px;flex:0 0 auto}
+.tg-title{margin:0;font-size:22px;font-weight:700;line-height:1.2;letter-spacing:-.015em;color:#141414}
+.tg-sub{margin:0;font-size:14px;line-height:1.45;color:#57585b}
+.tg-lbl{display:block;font-size:13px;font-weight:600;color:#141414;margin-bottom:6px}
+.tg-field{position:relative;display:flex;align-items:center}
+.tg-inp{width:100%;height:44px;padding:0 62px 0 12px;font:inherit;font-size:16px;color:#141414;background:#ffffff;border:1px solid #c5bbb0;border-radius:4px;appearance:none;-webkit-appearance:none;transition:border-color .12s,box-shadow .12s}
+.tg-inp::placeholder{color:#9a948b}
+.tg-inp:focus{outline:none;border-color:#ef4e2f;box-shadow:0 0 0 3px rgba(239,78,47,.16)}
+.tg-inp:disabled{background:#f6f3ee;color:#7d7870}
+.tg-eye{position:absolute;right:5px;top:50%;transform:translateY(-50%);height:34px;padding:0 9px;border:0;border-radius:3px;background:transparent;color:#57585b;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.tg-eye:hover:not(:disabled){background:#ede7dd;color:#141414}
+.tg-eye:focus-visible{outline:2px solid #ef4e2f;outline-offset:1px}
+.tg-eye:disabled{opacity:.5;cursor:default}
+.tg-rem{display:flex;align-items:center;gap:9px;margin:14px 0 18px;font-size:13.5px;line-height:1.35;color:#57585b;cursor:pointer;user-select:none}
+.tg-rem input{width:16px;height:16px;margin:0;accent-color:#ef4e2f;cursor:pointer;flex:0 0 auto}
+.tg-rem input:focus-visible{outline:2px solid #ef4e2f;outline-offset:2px}
+.tg-err{margin:0 0 14px;padding:9px 12px;border:1px solid #e7c0bd;border-radius:4px;background:#fbeceb;color:#8f2421;font-size:13px;line-height:1.4}
+.tg-btn{width:100%;height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:4px;background:#ef4e2f;color:#ffffff;font:inherit;font-size:15px;font-weight:600;cursor:pointer;transition:background-color .12s}
+.tg-btn:hover:not(:disabled){background:#d43c1e}
+.tg-btn:active:not(:disabled){background:#b8322f}
+.tg-btn:focus-visible{outline:2px solid #141414;outline-offset:2px}
+.tg-btn:disabled{opacity:.72;cursor:default}
+.tg-spin{width:16px;height:16px;border:2px solid #ddd5c8;border-top-color:#ef4e2f;border-radius:50%;animation:tgspin .7s linear infinite;flex:0 0 auto}
+.tg-spin-w{border-color:rgba(255,255,255,.35);border-top-color:#ffffff}
+@keyframes tgspin{to{transform:rotate(360deg)}}
+.tg-status{margin:10px 0 0;font-size:12.5px;line-height:1.4;color:#7d7870;text-align:center}
+.tg-auto{display:flex;align-items:center;gap:10px;padding:8px 0 4px;font-size:14px;color:#57585b}
+.tg-foot{margin:20px 0 0;padding-top:12px;border-top:1px solid #ede7dd;font-size:11.5px;line-height:1.4;color:#7d7870}
+@media (max-width:440px){.tg-card{padding:26px 20px 20px}}
+@media (prefers-reduced-motion:reduce){.tg-spin{animation-duration:1.4s}}
+</style>
+</head>
+<body>
+<main class="tg-card">
+  <div class="tg-head">
+    <svg class="tg-mark" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="16" fill="#ef4e2f"/>
+      <circle cx="21" cy="10.5" r="3" fill="#fcd8c7"/>
+      <path d="M5 23l7.5-11 4.5 6.2 3-3.7L27 23H5z" fill="#fff"/>
+    </svg>
+    <h1 class="tg-title">Trip Guide</h1>
+    <p class="tg-sub" id="tg-sub" hidden>Enter the shared passphrase to unlock.</p>
+  </div>
+  <div class="tg-auto" id="tg-auto" role="status" aria-live="polite" hidden>
+    <span class="tg-spin" aria-hidden="true"></span>
+    <span>Loading&hellip;</span>
+  </div>
+  <form id="tg-form" novalidate hidden>
+    <label class="tg-lbl" for="tg-pw">Passphrase</label>
+    <div class="tg-field">
+      <input class="tg-inp" id="tg-pw" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Enter passphrase" required>
+      <button class="tg-eye" id="tg-eye" type="button" aria-controls="tg-pw" aria-label="Show passphrase" aria-pressed="false">Show</button>
+    </div>
+    <label class="tg-rem">
+      <input id="tg-rem" type="checkbox" checked>
+      <span>Remember on this device</span>
+    </label>
+    <div class="tg-err" id="tg-err" role="alert" hidden></div>
+    <button class="tg-btn" id="tg-btn" type="submit">
+      <span class="tg-spin tg-spin-w" id="tg-btn-spin" aria-hidden="true" hidden></span>
+      <span id="tg-btn-lbl">Unlock</span>
+    </button>
+    <p class="tg-status" id="tg-status" role="status" aria-live="polite" hidden></p>
+  </form>
+  <noscript><p class="tg-err">JavaScript is required to unlock this page.</p></noscript>
+  <p class="tg-foot">Decrypted locally in your browser.</p>
+</main>
+<script id="tg-cfg" type="application/json">{"v":1,"id":"be605d0d1fb23dde","kdf":"PBKDF2-SHA256","iter":1000000,"salt":"+LcrZhhnwqFcqsvurseGsg==","wrap":"jV+jklakpHg090kXVgNfrDNucEJNvQKNoKd9H+s7jrswdF9cSCvTh2C7b0as0YU5eypvzQYyTmvEgrp1","app":"a/851ee07f09c7532a.bin"}</script>
+<script>
+(function () {
+  'use strict';
+  const cfg = JSON.parse(document.getElementById('tg-cfg').textContent);
+  const storeKey = 'tg_k1_' + cfg.id;
+  const enc = new TextEncoder();
+  const dec = new TextDecoder();
+  const $ = id => document.getElementById(id);
+  const subEl = $('tg-sub'), autoEl = $('tg-auto'), formEl = $('tg-form');
+  const pwEl = $('tg-pw'), eyeEl = $('tg-eye'), remEl = $('tg-rem');
+  const errEl = $('tg-err'), btnEl = $('tg-btn'), spinEl = $('tg-btn-spin');
+  const btnLbl = $('tg-btn-lbl'), statusEl = $('tg-status');
+
+  class NetError extends Error {}
+
+  function b64ToBytes(s) {
+    const bin = atob(s);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function bytesToB64(u8) {
+    let bin = '';
+    for (let i = 0; i < u8.length; i++) bin += String.fromCharCode(u8[i]);
+    return btoa(bin);
+  }
+
+  function lsGet() { try { return window.localStorage.getItem(storeKey); } catch (_) { return null; } }
+  function lsSet(v) { try { window.localStorage.setItem(storeKey, v); } catch (_) {} }
+  function lsDel() { try { window.localStorage.removeItem(storeKey); } catch (_) {} }
+
+  function showErr(msg) { errEl.textContent = msg || ''; errEl.hidden = !msg; }
+  function setStatus(msg) { statusEl.textContent = msg || ''; statusEl.hidden = !msg; }
+  function setBusy(busy, lbl, status) {
+    pwEl.disabled = eyeEl.disabled = remEl.disabled = btnEl.disabled = busy;
+    spinEl.hidden = !busy;
+    btnLbl.textContent = lbl || 'Unlock';
+    setStatus(status || '');
+  }
+  function showForm(focus) {
+    autoEl.hidden = true;
+    subEl.hidden = false;
+    formEl.hidden = false;
+    if (focus && window.matchMedia && window.matchMedia('(pointer: fine)').matches) pwEl.focus();
+  }
+
+  const subtle = window.crypto && window.crypto.subtle;
+  const hasGunzip = typeof window.DecompressionStream === 'function';
+  if (!subtle || !hasGunzip) {
+    showForm(false);
+    setBusy(true, 'Unlock', '');
+    spinEl.hidden = true;
+    showErr(!subtle
+      ? 'Web Crypto is unavailable. Open this page over HTTPS in a modern browser.'
+      : 'This browser does not support built-in decompression. Please update your browser.');
+    return;
+  }
+  if (cfg.v !== 1 || cfg.kdf !== 'PBKDF2-SHA256') {
+    showForm(false);
+    setBusy(true, 'Unlock', '');
+    spinEl.hidden = true;
+    showErr('Unsupported bundle format.');
+    return;
+  }
+
+  let appBufPromise = null;
+  function getAppBuf() {
+    if (!appBufPromise) {
+      appBufPromise = (async () => {
+        let r;
+        try { r = await fetch('./' + cfg.app); }
+        catch (e) { throw new NetError('Network error'); }
+        if (!r.ok) throw new NetError('HTTP ' + r.status);
+        try { return await r.arrayBuffer(); }
+        catch (e) { throw new NetError('Read error'); }
+      })().catch(e => { appBufPromise = null; throw e; });
+    }
+    return appBufPromise;
+  }
+
+  async function decGcm(key, buf, aad) {
+    const u8 = buf instanceof Uint8Array ? buf : new Uint8Array(buf);
+    if (u8.byteLength < 28) throw new Error('Truncated ciphertext');
+    return subtle.decrypt(
+      { name: 'AES-GCM', iv: u8.subarray(0, 12), additionalData: enc.encode(aad) },
+      key,
+      u8.subarray(12)
+    );
+  }
+
+  async function unwrapOnce(pw, salt, wrap) {
+    const base = await subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveKey']);
+    const kek = await subtle.deriveKey(
+      { name: 'PBKDF2', salt, iterations: cfg.iter, hash: 'SHA-256' },
+      base,
+      { name: 'AES-GCM', length: 256 },
+      false,
+      ['decrypt']
+    );
+    const raw = new Uint8Array(await decGcm(kek, wrap, 'dek:v1:' + cfg.id));
+    if (raw.byteLength !== 32) throw new Error('Bad key length');
+    return raw;
+  }
+
+  async function unwrapDek(pw) {
+    const salt = b64ToBytes(cfg.salt);
+    const wrap = b64ToBytes(cfg.wrap);
+    try {
+      return await unwrapOnce(pw, salt, wrap);
+    } catch (e) {
+      const trimmed = pw.trim();
+      if (trimmed && trimmed !== pw) return unwrapOnce(trimmed, salt, wrap);
+      throw e;
+    }
+  }
+
+  async function openApp(dekRaw, appBuf) {
+    const dekKey = await subtle.importKey('raw', dekRaw, { name: 'AES-GCM' }, false, ['decrypt']);
+    const gz = await decGcm(dekKey, appBuf, 'app:v1');
+    const stream = new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const frame = await new Response(stream).arrayBuffer();
+    if (frame.byteLength < 4) throw new Error('Bad frame');
+    const mLen = new DataView(frame).getUint32(0, false);
+    if (4 + mLen > frame.byteLength) throw new Error('Bad frame length');
+    const manifest = JSON.parse(dec.decode(new Uint8Array(frame, 4, mLen)));
+    if (!manifest || manifest.v !== 1 || !Array.isArray(manifest.p) || !Array.isArray(manifest.t)) {
+      throw new Error('Bad manifest');
+    }
+    const html = dec.decode(new Uint8Array(frame, 4 + mLen));
+    return { dekKey, manifest, html };
+  }
+
+  function makeMedia(dekKey, manifest) {
+    const mime = manifest.mime || 'application/octet-stream';
+    const pools = {
+      p: { list: manifest.p, max: 20, cache: new Map(), inflight: new Map() },
+      t: { list: manifest.t, max: 80, cache: new Map(), inflight: new Map() }
+    };
+    let locked = false;
+
+    function inUse(url) {
+      const imgs = document.getElementsByTagName('img');
+      for (let i = 0; i < imgs.length; i++) {
+        if (imgs[i].getAttribute('src') === url || imgs[i].currentSrc === url) return true;
+      }
+      return false;
+    }
+
+    function trim(pool) {
+      if (pool.cache.size <= pool.max) return;
+      for (const [k, u] of pool.cache) {
+        if (pool.cache.size <= pool.max) break;
+        if (inUse(u)) continue;
+        pool.cache.delete(k);
+        URL.revokeObjectURL(u);
+      }
+    }
+
+    function load(kind, n) {
+      const pool = pools[kind];
+      if (locked || !pool || !Number.isInteger(n) || n < 1 || n > pool.list.length) {
+        return Promise.reject(new Error('Invalid asset'));
+      }
+      if (pool.cache.has(n)) {
+        const u = pool.cache.get(n);
+        pool.cache.delete(n);
+        pool.cache.set(n, u);
+        return Promise.resolve(u);
+      }
+      if (pool.inflight.has(n)) return pool.inflight.get(n);
+      const hex = pool.list[n - 1];
+      const aad = kind + ':' + String(n).padStart(3, '0');
+      const p = (async () => {
+        const r = await fetch('./a/' + hex + '.bin');
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const pt = await decGcm(dekKey, await r.arrayBuffer(), aad);
+        if (locked) throw new Error('Locked');
+        const url = URL.createObjectURL(new Blob([pt], { type: mime }));
+        if (pool.inflight.get(n) === p) pool.inflight.delete(n);
+        const prev = pool.cache.get(n);
+        if (prev && prev !== url && !inUse(prev)) URL.revokeObjectURL(prev);
+        pool.cache.delete(n);
+        pool.cache.set(n, url);
+        trim(pool);
+        return url;
+      })().catch(e => {
+        if (pool.inflight.get(n) === p) pool.inflight.delete(n);
+        throw e;
+      });
+      pool.inflight.set(n, p);
+      return p;
+    }
+
+    function evict(kind, n) {
+      const pool = pools[kind];
+      if (!pool) return;
+      pool.inflight.delete(n);
+      const u = pool.cache.get(n);
+      if (u) {
+        pool.cache.delete(n);
+        if (!inUse(u)) URL.revokeObjectURL(u);
+      }
+    }
+
+    function lock() {
+      locked = true;
+      lsDel();
+      for (const pool of [pools.p, pools.t]) {
+        pool.inflight.clear();
+        for (const u of pool.cache.values()) URL.revokeObjectURL(u);
+        pool.cache.clear();
+      }
+      window.location.reload();
+    }
+
+    return {
+      page: n => load('p', n),
+      thumb: n => load('t', n),
+      preload: n => load('p', n),
+      evict,
+      lock
+    };
+  }
+
+  function mount(html) {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    if (doc.documentElement.lang) document.documentElement.lang = doc.documentElement.lang;
+    document.head.querySelectorAll('style, link[data-tg]').forEach(el => el.remove());
+    document.title = doc.title;
+    doc.head.querySelectorAll('link, style').forEach(el => {
+      if (el.tagName === 'LINK') {
+        const ln = document.createElement('link');
+        for (const a of el.attributes) {
+          if (a.name === 'onload' && a.value === "this.media='all'") {
+            ln.addEventListener('load', function () { this.media = 'all'; });
+          } else {
+            ln.setAttribute(a.name, a.value);
+          }
+        }
+        document.head.appendChild(ln);
+      } else {
+        const st = document.createElement('style');
+        for (const a of el.attributes) st.setAttribute(a.name, a.value);
+        st.textContent = el.textContent;
+        document.head.appendChild(st);
+      }
+    });
+    for (const id of ['pv-probe-thumb', 'pv-probe-page']) {
+      const pr = doc.getElementById(id);
+      if (pr) pr.remove();
+    }
+    const scripts = Array.from(doc.body.querySelectorAll('script')).map(s => {
+      const info = { id: s.id, type: s.getAttribute('type'), text: s.textContent };
+      s.remove();
+      return info;
+    });
+    for (const a of Array.from(document.body.attributes)) document.body.removeAttribute(a.name);
+    for (const a of doc.body.attributes) document.body.setAttribute(a.name, a.value);
+    document.body.innerHTML = doc.body.innerHTML;
+    for (const info of scripts) {
+      const s = document.createElement('script');
+      if (info.id) s.id = info.id;
+      if (info.type) s.type = info.type;
+      s.textContent = info.text;
+      document.body.appendChild(s);
+    }
+    const opts = document.getElementById('opts-pop');
+    if (opts) {
+      const grp = document.createElement('div');
+      grp.className = 'opt-group';
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn-sm';
+      btn.style.width = '100%';
+      btn.textContent = 'Lock & forget on this device';
+      btn.addEventListener('click', () => window.__PV_MEDIA__.lock());
+      grp.appendChild(btn);
+      opts.insertBefore(grp, opts.querySelector('.opt-foot') || null);
+    }
+  }
+
+  function finish(opened) {
+    pwEl.value = '';
+    appBufPromise = null;
+    window.__PV_MEDIA__ = makeMedia(opened.dekKey, opened.manifest);
+    mount(opened.html);
+  }
+
+  eyeEl.addEventListener('click', () => {
+    const show = pwEl.type === 'password';
+    pwEl.type = show ? 'text' : 'password';
+    eyeEl.textContent = show ? 'Hide' : 'Show';
+    eyeEl.setAttribute('aria-label', show ? 'Hide passphrase' : 'Show passphrase');
+    eyeEl.setAttribute('aria-pressed', show ? 'true' : 'false');
+    pwEl.focus();
+  });
+
+  formEl.addEventListener('submit', async e => {
+    e.preventDefault();
+    showErr('');
+    const pw = pwEl.value;
+    if (!pw) {
+      showErr('Please enter the passphrase.');
+      pwEl.focus();
+      return;
+    }
+    setBusy(true, 'Unlocking\u2026', 'Checking passphrase\u2026');
+    const appP = getAppBuf();
+    appP.catch(() => {});
+    let dekRaw;
+    try {
+      dekRaw = await unwrapDek(pw);
+    } catch (_) {
+      setBusy(false, 'Unlock', '');
+      showErr('Incorrect passphrase. Please try again.');
+      pwEl.focus();
+      pwEl.select();
+      return;
+    }
+    let opened;
+    try {
+      setStatus('Loading guide\u2026');
+      const appBuf = await appP;
+      opened = await openApp(dekRaw, appBuf);
+      if (remEl.checked) lsSet(bytesToB64(dekRaw));
+      else lsDel();
+    } catch (err) {
+      setBusy(false, 'Unlock', '');
+      if (err instanceof NetError) {
+        showErr('Could not load the guide. Check your connection and try again.');
+      } else {
+        appBufPromise = null;
+        showErr('Could not decrypt the guide data. Please reload and try again.');
+      }
+      return;
+    } finally {
+      dekRaw.fill(0);
+    }
+    finish(opened);
+  });
+
+  const cached = lsGet();
+  if (cached) {
+    autoEl.hidden = false;
+    (async () => {
+      let dekRaw = null;
+      let opened;
+      try {
+        dekRaw = b64ToBytes(cached);
+        if (dekRaw.byteLength !== 32) throw new Error('Bad cached key');
+        const appBuf = await getAppBuf();
+        opened = await openApp(dekRaw, appBuf);
+      } catch (err) {
+        if (err instanceof NetError) {
+          showErr('Could not load the guide. Check your connection and try again.');
+        } else {
+          lsDel();
+          appBufPromise = null;
+        }
+        showForm(true);
+        return;
+      } finally {
+        if (dekRaw) dekRaw.fill(0);
+      }
+      finish(opened);
+    })();
+  } else {
+    showForm(true);
+  }
+})();
+</script>
+</body>
+</html>
